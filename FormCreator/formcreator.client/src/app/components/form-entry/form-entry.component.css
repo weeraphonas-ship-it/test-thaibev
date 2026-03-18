@@ -1,0 +1,39 @@
+.cancel-btn {
+    margin: 1rem;
+    height: 30px;
+    width: auto;
+    background-color: red;
+    color: white;
+    border-radius: 0.5rem;
+}
+
+.save-btn {
+    margin: 1rem;
+    height: 30px;
+    width: auto;
+    background-color: blue;
+    color: white;
+    border-radius: 0.5rem;
+}
+
+.flex {
+    display: flex;
+}
+
+.items-center {
+    text-align: center
+}
+
+.items-start {
+    text-align: left
+}
+
+.input {
+    width: 50%;
+}
+
+.lable-fixed {
+    text-align: left;
+    width: 100px;
+    display: inline-block;
+}

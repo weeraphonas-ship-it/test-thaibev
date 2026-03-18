@@ -1,0 +1,14 @@
+<div style="width: 100%;" class="items-center">
+  <label for="formName" class="lable-fixed">คำถาม</label>
+  <input id="formName" type="text" [maxlength]="maxLenghtFormName" class="input" [(ngModel)]="form.formName" />
+
+  <div *ngFor="let choice of form.choices" style="margin-top: 1rem;">
+    <label for="formName" class="lable-fixed">คำถามที่ {{ choice.seq }}</label>
+    <input id="formName" type="text" [maxlength]="maxLengthChoiceText" class="input" [(ngModel)]="choice.choiceText" />
+  </div>
+
+  <div class="items-center">
+    <button id="save-btn" class="save-btn" (click)="onClickCreateForm()">บันทึก</button>
+    <button id="cancel-btn" class="cancel-btn" (click)="onClickCancelForm()">ยกเลิก</button>
+  </div>
+</div>

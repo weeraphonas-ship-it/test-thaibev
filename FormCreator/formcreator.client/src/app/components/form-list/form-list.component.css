@@ -1,0 +1,18 @@
+.create-btn{
+    height: 30px;
+    width: auto;
+    background-color: green;
+    color: white ;
+    border-radius: 0.5rem;
+}
+.delete-btn{
+    margin: 1rem;
+    height: 30px;
+    width: auto;
+    background-color: red;
+    color: white ;
+    border-radius: 0.5rem;
+}
+.flex {
+    display: flex;
+}

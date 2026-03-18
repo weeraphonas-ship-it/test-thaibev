@@ -1,0 +1,17 @@
+<button id="AddFormBtn" class="create-btn" (click)="onClickAddQuestion()">เพิ่มข้อสอบ</button>
+
+<div *ngFor="let form of forms$ | async">
+    <div class="flex">
+        <h3 [attr.id]="'formName-' + form.id">{{ form.formName }}</h3> <button [attr.id]="'delete-' + form.id"
+            class="delete-btn" (click)="onClickDeleteForm(form)">ลบ</button>
+    </div>
+
+    <div *ngFor="let choice of form.choices">
+        <label>
+            <input type="radio" [attr.id]="'form-' + form.id + '-choice-' + choice.seq"
+                [attr.name]="'form-' + form.id + '-choice-' + choice.seq" (change)="onChoiceSelected(form, choice)"
+                [checked]="choice.seq === form.seletedChoiceSeq" />
+            {{ choice.choiceText }}
+        </label>
+    </div>
+</div>

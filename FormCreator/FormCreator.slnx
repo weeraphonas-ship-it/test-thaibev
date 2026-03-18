@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Domain/Domain.csproj" Id="31fee2e4-6b26-4348-ad73-33f816fe01b2" />
+  <Project Path="formcreator.client/formcreator.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="FormCreator.Server/FormCreator.Server.csproj" />
+  <Project Path="Service/Service.csproj" Id="920fa4e3-5905-4e58-af62-205b0c4ebeb7" />
+</Solution>
